@@ -1,0 +1,30 @@
+print("calculator")
+
+number1=float(input("first number:"))
+
+operator= input("choose + or - or * or /:")
+
+number2=float(input("second number: "))
+
+if number2==0:
+    if operator=="+":
+        print("Result:", number1 + number2)
+    
+    
+elif operator=="-":
+         print("result", number1-number2)
+                                                                                                      
+ 
+elif operator=="*":
+    print("result", number1*number2)
+
+
+elif operator=="/":
+    print("result", number1/number2)
+
+
+
+else:
+    print("lnvalid operator")   
+
+                      
